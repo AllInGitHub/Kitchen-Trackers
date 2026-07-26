@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{879edbe5-2f17-4732-b38b-1e9f22c01ea6}">
+		<property name="name">
+			<value>Area</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d67efc28-56c5-4bf0-ba01-90938963594c}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3c4047ca-bb21-4f1d-b57e-c2fdae4c656f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3c4047ca-bb21-4f1d-b57e-c2fdae4c656f}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Regular</value>
+			<value>Hall</value>
+			<value>Robot</value>
+		</property>
+		<property name="isHeld">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

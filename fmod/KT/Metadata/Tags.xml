@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="MasterTagFolder" id="{0a5ddfb6-b8ac-4337-9947-70ae89f8c775}">
+		<property name="name">
+			<value>Master</value>
+		</property>
+		<relationship name="items">
+			<destination>{b7136d76-d171-49aa-a122-406193b4599a}</destination>
+		</relationship>
+	</object>
+	<object class="Tag" id="{b7136d76-d171-49aa-a122-406193b4599a}">
+		<property name="name">
+			<value>EN</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,11 @@
+/export
+/.vscode
+/fmod/KT/.cache
+/fmod/KT/Build
+/fmod/KT/.unsaved
+*.kra~
+*.aup3-wal
+*.aup3-shm
+/exportPreGit
+.DS_Store
+/corrscope

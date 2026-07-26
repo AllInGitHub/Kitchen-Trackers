@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="AudioFile" id="{57ebc8da-145e-4310-a1e4-80007150d5fb}">
+		<property name="assetPath">
+			<value>Music/kitchen trackers moonlight sonata.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>34.000022675736965</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{76dbbd5c-a412-4f72-9f97-9bdcf7274f87}</destination>
+		</relationship>
+	</object>
+</objects>

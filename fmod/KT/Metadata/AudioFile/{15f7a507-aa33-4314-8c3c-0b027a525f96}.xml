@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="AudioFile" id="{15f7a507-aa33-4314-8c3c-0b027a525f96}">
+		<property name="assetPath">
+			<value>SFX/step.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.044013605442176869</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{76dbbd5c-a412-4f72-9f97-9bdcf7274f87}</destination>
+		</relationship>
+	</object>
+</objects>

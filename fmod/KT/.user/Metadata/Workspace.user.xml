@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="Workspace" id="{8ced9f13-040d-4bc9-86f4-c205b283afcf}">
+		<relationship name="projectSettings">
+			<destination>{79892f6e-d0b5-4d90-951d-0eb5a93608d5}</destination>
+		</relationship>
+		<relationship name="changelist">
+			<destination>{e2b37bd6-d033-4aff-b747-3f7130691279}</destination>
+		</relationship>
+		<relationship name="profilerSessionFolder">
+			<destination>{a31622c1-ecef-4f3f-baf4-5558c7194d04}</destination>
+		</relationship>
+	</object>
+	<object class="ProjectSettings" id="{79892f6e-d0b5-4d90-951d-0eb5a93608d5}">
+		<relationship name="activeLocale">
+			<destination>{458ba74f-7fc6-42ce-819b-a12e4aeebd05}</destination>
+		</relationship>
+		<relationship name="activePlatform">
+			<destination>{57c6207a-047c-489d-b98d-7b289671e260}</destination>
+		</relationship>
+	</object>
+	<object class="WorkspaceChangelist" id="{e2b37bd6-d033-4aff-b747-3f7130691279}" />
+</objects>

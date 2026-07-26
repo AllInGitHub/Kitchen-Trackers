@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{84b81dce-0536-45ba-add2-06509be38130}">
+		<property name="name">
+			<value>Challenge Mode</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d67efc28-56c5-4bf0-ba01-90938963594c}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9c43d8d2-2449-4351-919e-aecae75ce7ff}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9c43d8d2-2449-4351-919e-aecae75ce7ff}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>FALSE</value>
+			<value>TRUE</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

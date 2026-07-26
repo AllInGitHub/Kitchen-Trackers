@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{c4aa86c9-bb12-4ff3-b5d2-3d377b34516f}">
+		<property name="name">
+			<value>Battle Mode</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d67efc28-56c5-4bf0-ba01-90938963594c}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3831f823-228e-4aa2-b494-b8a9f9b61ff9}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3831f823-228e-4aa2-b494-b8a9f9b61ff9}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>FALSE</value>
+			<value>TRUE</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

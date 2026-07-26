@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="AudioFile" id="{690cd141-0aec-46c6-8107-8a0ff8edbf35}">
+		<property name="assetPath">
+			<value>Music/kitchen trackers fah.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>31.866689342403628</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{76dbbd5c-a412-4f72-9f97-9bdcf7274f87}</destination>
+		</relationship>
+	</object>
+</objects>

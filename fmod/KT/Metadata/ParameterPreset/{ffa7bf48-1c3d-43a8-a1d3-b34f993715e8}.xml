@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.00.00">
+	<object class="ParameterPreset" id="{ffa7bf48-1c3d-43a8-a1d3-b34f993715e8}">
+		<property name="name">
+			<value>Direction</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d67efc28-56c5-4bf0-ba01-90938963594c}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{c7dac02d-628b-46af-863c-d983466f254c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{c7dac02d-628b-46af-863c-d983466f254c}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Forward</value>
+			<value>Backward</value>
+		</property>
+		<property name="isHeld">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
